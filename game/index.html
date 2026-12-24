@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Vale — The Lantern Road</title>
+<meta name="description" content="An original open-world browser game: cross a whole valley on foot or by sail-rigged wind-cart, relighting five beacons from Bramblewick Village to Frostwatch Keep.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #101820; overflow: hidden; }
+  #game-canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback { color: #f3e5c3; font-family: Georgia, serif; padding: 2rem; display: none; }
+</style>
+</head>
+<body>
+<canvas id="game-canvas" aria-label="Emberfall Vale open world game"></canvas>
+<div id="fallback">Emberfall Vale needs JavaScript and a desktop browser.</div>
+<noscript><p style="color:#f3e5c3;font-family:Georgia,serif;padding:2rem">Emberfall Vale needs JavaScript enabled to light the Lantern Road.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
